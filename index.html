@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Video Ad Page</title>
+  <link rel="stylesheet" href="new.css" />
+</head>
+<body>
+  <div class="video-container">
+    <h1 id="video-title">Loading...</h1>
+    <div class="video-wrapper">
+      <video id="video-player" autoplay muted></video>
+
+      <a href="https://www.typingclub.com" id="promo-link" target="_blank" style="display:none;">
+        <img src="2.jpg" alt="promo" id="promo-image" />
+      </a>
+
+      <button id="skip-btn" style="display:none;">Skip Ad</button>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-bar" id="progress-bar" style="display:none;">
+      <div class="progress-fill" id="progress-fill"></div>
+      <div class="tooltip" id="progress-tooltip">0s left</div>
+    </div>
+
+    <!-- Left-side ad (Video Ad) -->
+    <div id="left-ad">
+      <button id="close-ad-btn">&times;</button>
+      <div class="ad-content">
+        <video id="left-ad-video" autoplay muted loop></video>
+        <p class="ad-caption" id="left-ad-caption">buy this ball to score goals</p>
+      </div>
+    </div>
+
+    <!-- Right-side ad (Rotating Image) -->
+    <div id="right-ad">
+      <button id="close-right-ad-btn">&times;</button>
+      <div class="ad-content">
+        <img id="right-ad-img" src="placeholder.jpg" alt="Right Ad" />
+        <p class="ad-caption" id="right-ad-caption">just click it</p>
+      </div>
+    </div>
+
+    <p id="status">Loading...</p>
+
+    <!-- === Project Info Link === -->
+    <div style="margin-top: 30px;">
+      <a href="information1.html" target="_blank" style="
+        text-decoration: none;
+        background-color: #0044cc;
+        color: white;
+        padding: 10px 16px;
+        border-radius: 8px;
+        font-weight: bold;
+        display: inline-block;
+      ">
+        📄 View Project Info
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

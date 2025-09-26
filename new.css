@@ -1,0 +1,209 @@
+/* === GENERAL BODY STYLING === */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.video-container {
+  text-align: center;
+  position: relative;
+}
+
+/* === VIDEO PLAYER STYLING === */
+.video-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+video#video-player {
+  width: 640px;
+  height: 360px;
+  border-radius: 10px;
+  display: block;
+  background: black;
+}
+
+/* === SKIP BUTTON === */
+#skip-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: rgba(70, 246, 12, 0.8);
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  display: none;
+  z-index: 10;
+}
+
+#skip-btn:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+/* === PROMO IMAGE === */
+#promo-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  display: none;
+  text-decoration: none;
+}
+
+#promo-image {
+  width: 500px;
+  height: auto;
+  border: 4px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+/* === PROGRESS BAR === */
+.progress-bar {
+  margin-top: 10px;
+  width: 640px;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+  margin-left: auto;
+  margin-right: auto;
+  display: none;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: yellow;
+  border-radius: 4px;
+  transition: width 0.1s linear;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 6px;
+  background: black;
+  color: white;
+  padding: 3px 6px;
+  font-size: 12px;
+  border-radius: 3px;
+  white-space: nowrap;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.progress-bar:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* === AD CAPTIONS SHARED === */
+.ad-caption {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px;
+  color: #333;
+  background: #fff;
+  user-select: none;
+}
+
+/* === LEFT-SIDE AD IMPROVED === */
+#left-ad {
+  position: fixed;
+  top: 90px;
+  left: 20px;
+  width: 220px;
+  background: linear-gradient(to bottom, #ffffff, #f4f4f4);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  z-index: 10;
+  border: 2px solid #eee;
+}
+
+#left-ad:hover {
+  transform: scale(1.06);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+#left-ad video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #ccc;
+}
+
+/* === RIGHT-SIDE AD IMPROVED === */
+#right-ad {
+  position: fixed;
+  top: 100px;
+  right: 20px;
+  width: 220px;
+  background: linear-gradient(to bottom, #ffffff, #f0f0f0);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  z-index: 10;
+  border: 2px solid #eee;
+}
+
+#right-ad:hover {
+  transform: scale(1.06);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+#right-ad img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #ccc;
+}
+
+/* === CLOSE BUTTONS IMPROVED === */
+#close-ad-btn,
+#close-right-ad-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  color: white;
+  font-size: 14px;
+  line-height: 22px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 11;
+  transition: background 0.2s;
+}
+
+#close-ad-btn:hover,
+#close-right-ad-btn:hover {
+  background: rgba(255, 0, 0, 0.8);
+}

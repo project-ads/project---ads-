@@ -1,0 +1,31 @@
+{
+  "ad": {
+    "title": "Watch this amazing product ad!",
+    "url": "5.mp4"
+  },
+  "main": {
+    "title": "NOW YOU CAN ENJOY THE VIDEO!",
+    "url": "w.mp4"
+  },
+  "leftAd": {
+    "video": "hobby.mp4",
+    "caption": "buy these shoes to score goals"
+  },
+  "rightAdRotation": [
+    {
+      "img": "19.jpg",
+      "url": "https://www.nike.com/football",
+      "caption": "click this to buy the football! site 1"
+    },
+    {
+      "img": "9.jpg",
+      "url": "https://site2.com",
+      "caption": "click to see what happens 2"
+    },
+    {
+      "img": "11.jpg",
+      "url": "https://site3.com",
+      "caption": "Your Right Ad Text for Site 3"
+    }
+  ]
+}
